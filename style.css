@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(235, 235, 189);
+}
+
+.container {
+    position: absolute;
+    width: 500px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(80, 67, 175);
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.heading {
+    text-decoration: underline;
+    text-align: center;
+    margin: 5px 0 20px 0; 
+    color: orange;
+}
+
+.tasks {
+    max-height: 350px;
+    overflow-y: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    flex: 1;
+}
+
+.inputwrapper{
+    display: flex;
+    align-items: center;
+    align-items: center;
+    min-width: 450px;
+    width: 95%;
+   
+}
+.inputbox{
+    cursor: url("cursors/pencil.cur"),auto;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: left;
+    color: whitesmoke;
+    border: none;
+    text-decoration: double;
+    background-color:  rgb(85, 155, 169);
+    height: 48%;
+    width: 430px;
+    padding-bottom: 20px;
+}
+.task-header{
+    margin-top: 10px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+#newtask{
+    border: 1px solid black;
+    font-weight: bolder;
+    text-decoration: solid;
+    color: black;
+    border-radius: 10px;
+    width: 80px;
+    background-color: rgb(240, 142, 13);
+    position: absolute;
+    right: 5%;
+    margin-top: 20px;
+    height: 20px;
+}
+
+#newtask:active{
+    color: white;
+    background-color: black;
+    transform: translate(2px,2px);
+}
+
+.number{
+    width: 30px;
+    height: 20px;
+    color: white;
+}
+.save-btn{
+    display: flex;
+    margin-top: 20px;
+}
+#save{
+    cursor: url("cursors/Normal Select.cur"),auto;
+    background-color: rgb(241, 190, 22);
+    height: 30px;
+    width: 120%;
+}
+
+#delete{
+    border: 1px solid black;
+    font-weight: bolder;
+    text-decoration: solid;
+    color: black;
+    border-radius: 10px;
+    width: 80px;
+    background-color: rgb(240, 142, 13);
+    position: absolute;
+    left: 5%;
+    margin-top: 20px;
+    height: auto;
+}
+#delete:active{
+    color: white;
+    background-color: black;
+    transform: translate(2px,2px);
+}
